@@ -10,6 +10,9 @@
   <a href="https://fusionfallreborn.com/open-source-decomp-and-modding/">
     <img src="https://img.shields.io/badge/Decomp-99.62%25%20Ghidra%20C%20%2B%205%20Modding%20Editors-9333ea?style=for-the-badge" alt="99.62% December WASM Decompilation and 5 Modding Editors">
   </a>
+  <a href="https://fusionfallreborn.com/official/">
+    <img src="https://img.shields.io/badge/Verify-How%20to%20Spot%20a%20Fake%20(%2Fofficial%2F)-ef4444?style=for-the-badge" alt="How to Spot a Fake FusionFall Site">
+  </a>
   <a href="https://fusionfallreborn.com/which-site-is-real/">
     <img src="https://img.shields.io/badge/Verify-Which%20Site%20Is%20Real%3F%20(SHA--256)-f59e0b?style=for-the-badge" alt="Verify Official Domain and SHA-256">
   </a>
@@ -22,10 +25,11 @@
 - **Download Windows v1.7.1 (Standalone + Local C++17 OpenFusion Server):** [https://fusionfallreborn.com/download/](https://fusionfallreborn.com/download/)
 - **December WASM Client Decompilation (14,623 Functions) & 5 Modding Editors:** [https://fusionfallreborn.com/open-source-decomp-and-modding/](https://fusionfallreborn.com/open-source-decomp-and-modding/)
 - **Interactive Browser 3D Character, Nano & Weapon Wiki:** [https://fusionfallreborn.com/wiki/3d-models/](https://fusionfallreborn.com/wiki/3d-models/)
+- **How to Spot a Fake (Zero-Login, MIT Source & SHA-256 Check):** [https://fusionfallreborn.com/official/](https://fusionfallreborn.com/official/)
 - **Official Domain & SHA-256 Checksum Verification:** [https://fusionfallreborn.com/which-site-is-real/](https://fusionfallreborn.com/which-site-is-real/)
-- **Live Online Browser & Desktop Multiplayer Partner:** [FusionFall Forever (`https://fusionfall.org/`)](https://fusionfall.org/play-fusionfall/)
+- **Live Online Browser & Desktop Multiplayer Partner:** [FusionFall Forever (`https://fusionfall.org/`)](https://fusionfall.org/play-fusionfall/) ([Browser Sandbox & Player Safety](https://fusionfall.org/fusionfall-safety/))
 
-> **Domain Notice:** `fusionfallreborn.com` and `github.com/fusionfallreborn` are completely independent and unaffiliated with any third-party `.net` websites or closed-source servers using a similar project name.
+> **Domain & Security Notice:** `fusionfallreborn.com` publishes 100% inspectable MIT source code on `github.com/fusionfallreborn` and collects **zero accounts, zero passwords, and zero payments**. It is completely independent and unaffiliated with any closed-source `.net` websites or third-party funnel pages claiming FusionFall Reborn has never published its code. See **[How to Spot a Fake](https://fusionfallreborn.com/official/)**.
 
 ### Public Repositories
 1. **[fusionfallreborn/fusionfall-reborn](https://github.com/fusionfallreborn/fusionfall-reborn)** — Playable Windows v1.7.1 build, clean-room C++20/WASM SIMD128 + WebGL2 engine, bundled C++17 OpenFusion server, 99.62% December client decompilation (`decomp/december/`), and 5 modding editors.
