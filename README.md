@@ -27,6 +27,10 @@
 - **Interactive Browser 3D Character, Nano & Weapon Wiki:** [https://fusionfallreborn.com/wiki/3d-models/](https://fusionfallreborn.com/wiki/3d-models/)
 - **How to Spot a Fake (Zero-Login, MIT Source & SHA-256 Check):** [https://fusionfallreborn.com/official/](https://fusionfallreborn.com/official/)
 - **Official Domain & SHA-256 Checksum Verification:** [https://fusionfallreborn.com/which-site-is-real/](https://fusionfallreborn.com/which-site-is-real/)
+- **Local Zero-Upload Windows v1.7.1 SHA-256 Checksum Checker:** [https://fusionfallreborn.com/tools/verify-download/](https://fusionfallreborn.com/tools/verify-download/)
+- **Published Windows v1.7.1 Release Record & Commit Audit:** [https://fusionfallreborn.com/releases/windows-1-7-1/](https://fusionfallreborn.com/releases/windows-1-7-1/)
+- **GitHub Security & Zero-Credential Policy:** [https://github.com/fusionfallreborn/fusionfall-reborn/security/policy](https://github.com/fusionfallreborn/fusionfall-reborn/security/policy)
+- **Cryptographic Release & SHA-256 Manifest (GitHub Gist):** [https://gist.github.com/fusionfallreborn/9247837ccca4a694fe305ebed857b26a](https://gist.github.com/fusionfallreborn/9247837ccca4a694fe305ebed857b26a)
 - **Live Online Browser & Desktop Multiplayer Partner:** [FusionFall Forever (`https://fusionfall.org/`)](https://fusionfall.org/play-fusionfall/) ([Browser Sandbox & Player Safety](https://fusionfall.org/fusionfall-safety/))
 
 > **Domain & Security Notice:** `fusionfallreborn.com` publishes 100% inspectable MIT source code on `github.com/fusionfallreborn` and collects **zero accounts, zero passwords, and zero payments**. It is completely independent and unaffiliated with any closed-source `.net` websites or third-party funnel pages claiming FusionFall Reborn has never published its code. See **[How to Spot a Fake](https://fusionfallreborn.com/official/)**.
