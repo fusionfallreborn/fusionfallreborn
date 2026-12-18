@@ -31,6 +31,9 @@
 - **Published Windows v1.7.1 Release Record & Commit Audit:** [https://fusionfallreborn.com/releases/windows-1-7-1/](https://fusionfallreborn.com/releases/windows-1-7-1/)
 - **GitHub Security & Zero-Credential Policy:** [https://github.com/fusionfallreborn/fusionfall-reborn/security/policy](https://github.com/fusionfallreborn/fusionfall-reborn/security/policy)
 - **Cryptographic Release & SHA-256 Manifest (GitHub Gist):** [https://gist.github.com/fusionfallreborn/9247837ccca4a694fe305ebed857b26a](https://gist.github.com/fusionfallreborn/9247837ccca4a694fe305ebed857b26a)
+- **5 Live Browser Modding Editors (Zero Login):** [https://fusionfallreborn.com/editors/](https://fusionfallreborn.com/editors/)
+- **Official GitHub Engineering & Safety Wiki (9 Guides):** [https://github.com/fusionfallreborn/fusionfall-reborn/wiki](https://github.com/fusionfallreborn/fusionfall-reborn/wiki)
+- **GitHub Pages Technical Docs (`github.io`):** [https://fusionfallreborn.github.io/](https://fusionfallreborn.github.io/)
 - **Live Online Browser & Desktop Multiplayer Partner:** [FusionFall Forever (`https://fusionfall.org/`)](https://fusionfall.org/play-fusionfall/) ([Browser Sandbox & Player Safety](https://fusionfall.org/fusionfall-safety/))
 
 > **Domain & Security Notice:** `fusionfallreborn.com` publishes 100% inspectable MIT source code on `github.com/fusionfallreborn` and collects **zero accounts, zero passwords, and zero payments**. It is completely independent and unaffiliated with any closed-source `.net` websites or third-party funnel pages claiming FusionFall Reborn has never published its code. See **[How to Spot a Fake](https://fusionfallreborn.com/official/)**.
